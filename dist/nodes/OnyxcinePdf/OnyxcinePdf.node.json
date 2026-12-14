@@ -1,0 +1,29 @@
+{
+  "node": "n8n-nodes-onyxcine-pdf.onyxcinePdf",
+  "nodeVersion": "1.0",
+  "codexVersion": "1.0",
+  "categories": ["Development", "Productivity"],
+  "resources": {
+    "credentialDocumentation": [
+      {
+        "url": "https://onyxcine.com/pdf/docs"
+      }
+    ],
+    "primaryDocumentation": [
+      {
+        "url": "https://onyxcine.com/pdf"
+      }
+    ]
+  },
+  "alias": [
+    "PDF",
+    "HTML to PDF",
+    "Markdown to PDF",
+    "Invoice PDF",
+    "Receipt PDF",
+    "OG Image",
+    "Puppeteer",
+    "Gotenberg",
+    "Onyxcine"
+  ]
+}

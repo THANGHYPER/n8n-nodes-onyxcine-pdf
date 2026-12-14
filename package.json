@@ -1,0 +1,51 @@
+{
+  "name": "n8n-nodes-onyxcine-pdf",
+  "version": "1.0.0",
+  "description": "n8n community node for Onyxcine PDF API: generate invoices, receipts, AI markdown reports, HTML/URL PDFs, and 1200x630 OG images without Puppeteer or Gotenberg containers.",
+  "keywords": [
+    "n8n-community-node-package",
+    "n8n",
+    "pdf",
+    "html-to-pdf",
+    "markdown-to-pdf",
+    "invoice-pdf",
+    "og-image",
+    "onyxcine"
+  ],
+  "license": "MIT",
+  "homepage": "https://onyxcine.com/pdf",
+  "author": "Onyxcine Studio <support@onyxcine.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/THANGHYPER/n8n-nodes-onyxcine-pdf.git"
+  },
+  "bugs": {
+    "url": "https://github.com/THANGHYPER/n8n-nodes-onyxcine-pdf/issues"
+  },
+  "main": "dist/nodes/OnyxcinePdf/OnyxcinePdf.node.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test test/onyxcine-pdf-node.test.mjs"
+  },
+  "dependencies": {},
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  },
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": [
+      "dist/credentials/OnyxcinePdfApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/OnyxcinePdf/OnyxcinePdf.node.js"
+    ]
+  }
+}
