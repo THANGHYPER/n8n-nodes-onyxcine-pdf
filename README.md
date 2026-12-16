@@ -31,6 +31,13 @@ Official MIT **n8n community node** for [Onyxcine PDF API](https://onyxcine.com/
 - **Render 1200x630 OG Image**: Generate PNG or WebP Open Graph cards from `og-card`, custom HTML, or public URL.
 - **List Templates**: Fetch all 6 template schemas and sample payloads.
 
+## Related Open-Source Ecosystem
+
+- **GitHub Action (CI/CD — Official Marketplace):** [`onyxcine-pdf-action`](https://github.com/marketplace/actions/onyxcine-pdf-og-image-generator) · [Repo](https://github.com/THANGHYPER/onyxcine-pdf-action)
+- **MCP Server (`npx -y onyxcine-pdf-mcp`):** [`onyxcine-pdf-mcp`](https://github.com/THANGHYPER/onyxcine-pdf-mcp)
+- **TypeScript / Edge SDK (`npm i onyxcine-pdf`):** [`onyxcine-pdf`](https://github.com/THANGHYPER/onyxcine-pdf)
+- **6 Typed JSON Templates & Next.js Starter:** [`nextjs-invoice-pdf-templates`](https://github.com/THANGHYPER/nextjs-invoice-pdf-templates)
+
 ## License
 
 MIT
