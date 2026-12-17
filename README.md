@@ -2,7 +2,8 @@
 
 Official MIT **n8n community node** for [Onyxcine PDF API](https://onyxcine.com/pdf): generate print-ready invoices, receipts, AI markdown reports, proposals, certificates, HTML/URL PDFs, and `1200x630` Open Graph cards directly inside n8n Cloud or self-hosted n8n — **without bundling Puppeteer or running Gotenberg Docker containers**.
 
-- **Live Playground & 50 Free Renders/mo (no card):** https://onyxcine.com/pdf
+- **Live Playground & 50 Free Renders/mo (no card, code `FOUNDING15` for 15% off direct plans):** https://onyxcine.com/pdf
+- **RapidAPI Hub (1-Click PayPal / Card Billing):** https://rapidapi.com/StudioOnyxcine/api/onyxcine-pdf-og-image-api
 - **API Reference:** https://onyxcine.com/pdf/docs
 - **Serverless Bundle & TCO Benchmark (CC-BY-4.0):** https://onyxcine.com/pdf/benchmark
 - **Support:** support@onyxcine.com
